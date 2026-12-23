@@ -17,10 +17,11 @@
 ## 📁 Project Structure
 
 ```
-PAM-Matched-Filter-BER/
+PAM-Matched-Filter-BER-Analysis/
 │
-├── MATLAB/                # MATLAB simulation scripts
+├── Matlab_Code/           # MATLAB simulation scripts
 ├── Simulink/              # Simulink models (.slx files)
+├── Presentation/          # Project slides (PDF, PPTX)
 ├── Report/                # Full technical report (PDF)
 └── README.md
 ```
@@ -125,27 +126,27 @@ The optimal linear filter maximizing output SNR at sampling time Tₛ:
 ### MATLAB
 ```matlab
 % Run main simulation script
-run('main_simulation.m')
+run('Matlab_Code/CIE237_MATLAB.m')
 % Generates BER/SER curves for 2-PAM and 4-PAM
 ```
 
 ### Simulink
 ```matlab
 % Open 2-PAM model
-open('CIE237_FINAL_STABLE123.slx')
+open('Simulink/CIE237_FINAL_STABLE123.slx')
 
 % Open 4-PAM model
-open('CIE237_4PAMS.slx')
+open('Simulink/CIE237_4PAMS.slx')
 ```
 
 ---
 
 ## 👥 Team
 
-| Name | ID | Contribution |
-|---|---|---|
-| Mustafa Hesham Sallam | 202400624 | MATLAB implementation, theoretical derivations, BER analysis, pulse shaping |
-| Omar Ihab Fared Abdo | 202401437 | Simulink models, BER extraction, MATLAB–Simulink comparison, report |
+| Name | Contribution |
+|---|---|
+| Mustafa Hesham Sallam | MATLAB implementation, theoretical derivations, BER analysis, pulse shaping |
+| Omar Ihab Fared Abdo | Simulink models, BER extraction, MATLAB–Simulink comparison, report |
 
 Undergraduate project — Communications & Information Engineering Dept.
 **University of Science and Technology, Zewail City**
